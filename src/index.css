@@ -1,0 +1,37 @@
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background-color: #f9f9f9; /* light background */
+  color: #333;
+}
+
+/* Grid container padding fix */
+.MuiGrid-container {
+  padding: 20px !important;
+}
+
+.MuiCard-root {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.MuiCard-root:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.MuiButton-root {
+  font-weight: 600;
+  text-transform: none;
+}
+
+.MuiTypography-h6 {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.MuiTypography-body2 {
+  line-height: 1.5;
+}
